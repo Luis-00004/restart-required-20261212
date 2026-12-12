@@ -1,4 +1,4 @@
-# The trivial update: one button moves two pixels left, nothing else changes.
+# The trivial update: one button moves two pixels left, nothing else changes — that is the joke.
 UPDATE = "Restart in 10:00 to move one button two pixels left."
 # The collateral: things that cannot be restored from a tab.
 TIMING = "I will also lose your audiobook place,"
