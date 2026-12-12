@@ -1,9 +1,9 @@
-# The trivial update: one button moves two pixels.
-UPDATE = "Restart in 10:00 to move one button two pixels"
-# The timing: the worst possible moment, on purpose.
-TIMING = "— mid-screen-share, naturally."
-# The honesty: the snooze button was decorative, and the tabs pay for it.
-HONESTY = "'Remind me later' was decorative; your 47 tabs are collateral."
+# The trivial update: one button moves two pixels left.
+UPDATE = "Restart in 10:00 to move one button two pixels left."
+# The collateral: things that cannot be restored from a tab.
+TIMING = "I will also lose your audiobook place,"
+# The honesty: the restart takes the draft and the take with it.
+HONESTY = "your half-typed apology, and the take you finally nailed."
 
 LINE = " ".join([UPDATE, TIMING, HONESTY])
 
